@@ -4,55 +4,23 @@
 
 * Dit is mijn eerste keer dat ik ga werken met React. Hiervoor heb ik een korte [tutorial](https://www.youtube.com/watch?v=9D1x7-2FmTA&ab_channel=NetNinja) bekeken hoe dit in z'n werking gaat.
 
-
-## DOD
-
-**Technical requirements**
-- React, v17 or higher.
-- Use yarn, not npm.
-- You can use Typescript, or 'regular' JavaScript, whichever you prefer.
-- You can use a project generator like Create React App (or alike).
-- Use Git, send us the repository by making a git bundle, a ZIP file, or just share an online link to the repo.
-- The code needs to adhere to the standard React and Airbnb standards.
-- Use whatever editor or IDE you prefer.
-
-**General requirements**
-
-- Start your project by writing down a small plan, and share this with us.
-- Keep track of your progress using separate git commits with useful commit messages.
-- Choose external packages wisely. Do not write unnecessary code yourself.
-- This assessment does not cover a backend to communicate with. Some things can be hard-coded.
-
-**Functional requirements**
-
-- As a regular user, I want to be able to access the homepage on either / or /home.
-- As a regular user, I want to be able to login using a form on /login with username "uncinc" and password "letmein" in order to become a logged in user.
-- As a regular user, I want to get a message if I fill out wrong credentials.
-- As a logged in user, I want to be able to access a dashboard on /dashboard.
-- As a regular user, I want to access /dashboard from /home.
-- As a regular user, I want to be redirected to the login form when trying to access a page that I have no access to.
-- As a regular user, I want to be redirected from the login form to the page I originally wanted to go to.
-- As a logged in user, I want my session to be remembered, so that I can come back to the dashboard later without having to log in again.
-- As a logged in user, I want to be able to log out.
-
-**Things we will look out for**
-
-- Proper interpretation of the assignment: how well you read the assignment and specifications.
-- State management: how you deal with data being stored and shared throughout the application.
-- Proper use of existing packages: which packages you select, and why.
-- Code quality: how easy to understand your code is, and how well it conforms to standards.
-- A README explaining your thoughts and choices made during the assessment.
-- Use of tests (this is not obligated but a big plus!)
-- Good use of Git so send us a git repo
-
-**Things we will NOT look out for**
-
-- Styling, that is not really required for this assignment.
-- Security of the credentials, that is NOT part of this assignment.
-
 ***
 
-## Bouwen
+# Bouwen
+
+##Installatie
+
+Ik ben begonnen met het installeren van React doormiddel van: `yarn create react-app my-app`. Helaas werkte deze niet aangezien ik en te hoge versie heb van `Node`. 
+
+Hierdoor ben ik toch `NPM` gaan gebruiken en heb ik zo `React` kunnen installeren.
+
+## Router-dom
+
+Na wat onderzoek, ben ik erachter gekomen dat React gebruikt maakt van een bibliotheek die routing in React-webtoepassingen mogelijk maakt, of terwijl `React-Router-Dom`. Dit moet je installeren doormiddel `npm install react-router-dom`.
+
+
+
+
 
 
 
