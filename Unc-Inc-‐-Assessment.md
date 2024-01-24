@@ -1,4 +1,4 @@
-# Analyse
+# 1.Analyse
 
 **Framework - React**
 
@@ -6,9 +6,9 @@
 
 ***
 
-# Bouwen
+# 2.Bouwen
 
-##Installatie
+## Installatie
 
 Ik ben begonnen met het installeren van React doormiddel van: `yarn create react-app my-app`. Helaas werkte deze niet aangezien ik en te hoge versie heb van `Node`. 
 
