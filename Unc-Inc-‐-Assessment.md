@@ -18,6 +18,17 @@ Hierdoor ben ik toch `NPM` gaan gebruiken en heb ik zo `React` kunnen installere
 
 Na wat onderzoek, ben ik erachter gekomen dat React gebruikt maakt van een bibliotheek die routing in React-webtoepassingen mogelijk maakt, of terwijl `React-Router-Dom`. Dit moet je installeren doormiddel `npm install react-router-dom`.
 
+Hierdoor kon ik mijn eerste route aanmaken, zoals hieronder te zien:
+
+```
+  <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />}> </Route>
+      </Routes>
+    </BrowserRouter>
+
+```
+
 
 
 
