@@ -1,10 +1,13 @@
 # Analyse
 
-## Framework - React 
+**Framework - React**
 
-Dit is mijn eerste keer dat ik ga werken met React. Hiervoor heb ik een korte [tutorial](https://www.youtube.com/watch?v=9D1x7-2FmTA&ab_channel=NetNinja) bekeken hoe dit in z'n werking gaat.
+* Dit is mijn eerste keer dat ik ga werken met React. Hiervoor heb ik een korte [tutorial](https://www.youtube.com/watch?v=9D1x7-2FmTA&ab_channel=NetNinja) bekeken hoe dit in z'n werking gaat.
 
-## Technical requirements
+
+## DOD
+
+**Technical requirements**
 - React, v17 or higher.
 - Use yarn, not npm.
 - You can use Typescript, or 'regular' JavaScript, whichever you prefer.
@@ -13,14 +16,14 @@ Dit is mijn eerste keer dat ik ga werken met React. Hiervoor heb ik een korte [t
 - The code needs to adhere to the standard React and Airbnb standards.
 - Use whatever editor or IDE you prefer.
 
-## General requirements
+**General requirements**
 
 - Start your project by writing down a small plan, and share this with us.
 - Keep track of your progress using separate git commits with useful commit messages.
 - Choose external packages wisely. Do not write unnecessary code yourself.
 - This assessment does not cover a backend to communicate with. Some things can be hard-coded.
 
-## Functional requirements
+**Functional requirements**
 
 - As a regular user, I want to be able to access the homepage on either / or /home.
 - As a regular user, I want to be able to login using a form on /login with username "uncinc" and password "letmein" in order to become a logged in user.
@@ -32,7 +35,7 @@ Dit is mijn eerste keer dat ik ga werken met React. Hiervoor heb ik een korte [t
 - As a logged in user, I want my session to be remembered, so that I can come back to the dashboard later without having to log in again.
 - As a logged in user, I want to be able to log out.
 
-## Things we will look out for
+**Things we will look out for**
 
 - Proper interpretation of the assignment: how well you read the assignment and specifications.
 - State management: how you deal with data being stored and shared throughout the application.
@@ -42,7 +45,7 @@ Dit is mijn eerste keer dat ik ga werken met React. Hiervoor heb ik een korte [t
 - Use of tests (this is not obligated but a big plus!)
 - Good use of Git so send us a git repo
 
-## Things we will NOT look out for
+**Things we will NOT look out for**
 
 - Styling, that is not really required for this assignment.
 - Security of the credentials, that is NOT part of this assignment.
