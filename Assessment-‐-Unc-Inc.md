@@ -28,6 +28,11 @@ Hierdoor kon ik mijn eerste route aanmaken, zoals hieronder te zien:
     </BrowserRouter>
 
 ```
+## Login form
+
+Hier ga ik de Login pagina uitwerken, ik ben begonnen met het opzetten van een simple layout.
+
+<img width="459" alt="Scherm­afbeelding 2024-01-25 om 05 26 10" src="https://github.com/JalalToufik/Unc-Inc/assets/112856590/82d8fe46-874a-4811-9b78-cf8290b0ef0c">
 
 
 
