@@ -32,7 +32,7 @@ Hierdoor kon ik mijn eerste route aanmaken, zoals hieronder te zien:
 
 * Hier ga ik de Login pagina uitwerken, ik ben begonnen met het opzetten van een simple layout.
 
-<img width="378" alt="Scherm­afbeelding 2024-01-25 om 05 49 42" src="https://github.com/JalalToufik/Unc-Inc/assets/112856590/d6904deb-de73-4d8b-93c8-b53eca4e8aa3">
+<img width="369" alt="Scherm­afbeelding 2024-01-25 om 05 54 56" src="https://github.com/JalalToufik/Unc-Inc/assets/112856590/3fb5993a-a79f-4493-aa20-fa9c188c417d">
 
 
 * Het is de bedoeling dat de user kan inloggen met username "uncinc" en password "letmein". Hiervoor heb ik een [tutorial](https://contactmentor.com/login-form-react-js-code/) gevolgd aangezien ik dit nooit eerder heb gedaan.
